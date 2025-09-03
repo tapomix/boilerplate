@@ -1,0 +1,9 @@
+services:
+  dbgate:
+    container_name: dbgate
+    image: dbgate/dbgate:latest
+    restart: unless-stopped
+    ports:
+      - 8800:3000
+    volumes:
+      - ./data:/root/.dbgate
