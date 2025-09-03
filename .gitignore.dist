@@ -1,0 +1,15 @@
+###> tapomix/boilerplate ###
+
+# ide #
+/.idea
+/.vscode
+
+# castor #
+.castor.stub.php
+
+# dev #
+*.patch
+*.drawio
+/TODO.md
+
+###< tapomix/boilerplate ###
