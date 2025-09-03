@@ -1,0 +1,24 @@
+<?php
+
+use PhpCsFixer\Config;
+use PhpCsFixer\Finder;
+
+$finder = (new Finder())
+    ->in(__DIR__ . '/src')
+;
+
+return (new Config())
+    ->setFinder($finder)
+    ->setRules([
+        '@DoctrineAnnotation' => true,
+        '@Symfony' => true,
+
+        'phpdoc_summary' => false,
+        'phpdoc_to_comment' => [
+            'ignored_tags' => [
+                'var',
+            ],
+        ],
+    ])
+    // ->setUsingCache(false) # disable cache
+;
