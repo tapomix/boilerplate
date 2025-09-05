@@ -13,6 +13,9 @@ return (new Config())
         '@DoctrineAnnotation' => true,
         '@Symfony' => true,
 
+        'concat_space' => [
+            'spacing' => 'one',
+        ],
         'phpdoc_summary' => false,
         'phpdoc_to_comment' => [
             'ignored_tags' => [
