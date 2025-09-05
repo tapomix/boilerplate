@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Rector\CodeQuality\Rector\FuncCall\SimplifyRegexPatternRector;
 use Rector\CodeQuality\Rector\If_\ShortenElseIfRector;
 use Rector\CodingStyle\Rector\String_\UseClassKeywordForClassNameResolutionRector;
 use Rector\Config\RectorConfig;
@@ -40,9 +41,10 @@ return RectorConfig::configure()
     )
 
     ->withSkip([
-        StringableForToStringRector::class,
-        ShortenElseIfRector::class,
         InlineClassRoutePrefixRector::class,
+        SimplifyRegexPatternRector::class,
+        ShortenElseIfRector::class,
+        StringableForToStringRector::class,
         UseClassKeywordForClassNameResolutionRector::class,
     ])
 ;
