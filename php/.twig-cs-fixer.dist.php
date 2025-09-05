@@ -3,6 +3,7 @@
 use TwigCsFixer\Config\Config;
 use TwigCsFixer\File\Finder;
 use TwigCsFixer\Rules\File\FileNameRule;
+use TwigCsFixer\Rules\Literal\HashQuoteRule;
 use TwigCsFixer\Rules\Punctuation\PunctuationSpacingRule;
 use TwigCsFixer\Ruleset\Ruleset;
 use TwigCsFixer\Standard\Symfony;
@@ -18,6 +19,7 @@ $ruleset = (new Ruleset())
         ['{' => 1],
     ))
     ->removeRule(FileNameRule::class)
+    ->addRule(new HashQuoteRule())
 ;
 
 return (new Config())
